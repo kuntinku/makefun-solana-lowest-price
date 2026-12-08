@@ -14,15 +14,19 @@ invented — Kraken public API + CoinGecko public API):
 - Thesis: the post-crash bounce is spent, price pinned under $60,
   and the next leg breaks the Dec 6 low of $56.43, flushing toward
   the $53.00 crash shelf. The call is $55.76 — a break of the Dec 6
-  low, stopping short of the crash shelf.
+  low, confirmed by an hourly close under today's low of $58.63,
+  stopping short of the crash shelf.
+- Revision: the first draft said only "sellers break the low"; the
+  trigger is now explicit (an hourly close under $58.63), so the
+  call is one a trader can act on rather than a bare direction.
 """
 
 import os
 
 ENTRY = (
     "Lowest SOL $55.76: the bounce is spent, lower highs $62.96, "
-    "$62.94, $60.64, and sellers break the Dec 6 low of $56.43, "
-    "flushing toward the $53.00 crash shelf."
+    "$62.94, $60.64, and an hourly close under $58.63 breaks the "
+    "Dec 6 low of $56.43 toward the $53.00 crash shelf."
 )
 
 # The competition gates entry.txt at 1-180 characters (line + newline).
